@@ -1,12 +1,15 @@
-Welcome to the INFO2300-Assignment-3- wiki!
-Source Control for Health Horizon: Why We Chose GitHub
+# Welcome to the INFO2300-Assignment-3- wiki!
+
+## Source Control for Health Horizon: Why We Chose GitHub
 
 For the Health Horizon medical appointment booking app, managing our code properly was crucial. We needed a reliable way to keep track of changes, collaborate with the team, and ensure smooth development. After looking at different options, we decided to use GitHub for our source control. In this article, we'll explain why we chose GitHub over other tools and list the top three reasons behind our decision.
 
-What is Source Control?
+## What is Source Control?
+
 Source control (also called version control) is a system that helps developers track changes in their code over time. It lets us manage different versions of the code, making it easier to fix bugs, add features, and work together as a team. By using source control, we can track who made which changes and even go back to previous versions of the code if needed. For Health Horizon, using source control helped us stay organized and keep the app running smoothly.
 
-Why GitHub?
+## Why GitHub?
+
 GitHub is a platform that uses Git for version control, which allows developers to store their code, track changes, and collaborate more efficiently. We chose GitHub because it offers powerful features that help manage our project effectively. Here are the top three reasons why GitHub was the best choice for us:
 
 1. Great for Collaboration and Teamwork
@@ -33,7 +36,8 @@ Community Support: If we run into problems, we can look for solutions on GitHub.
 Learning and Growth: Being part of the GitHub community allows us to learn from other developers and stay updated on new best practices and tools. It’s a great environment for continuous learning.
 The resources and support from the GitHub community make it easier to build and improve Health Horizon.
 
-Conclusion
+## Conclusion
+
 For our Health Horizon medical appointment booking app, GitHub was the best choice for source control. It helps our team collaborate efficiently, integrates seamlessly with other tools, and provides access to a huge community of developers. By using GitHub, we can track our code changes, automate workflows, and find solutions quickly, which makes the development process smoother and faster.
 
 Whether you’re working on a small project or a large team, GitHub offers the tools and resources needed to manage your code effectively and build great apps. We’re excited to continue using GitHub as we develop and improve Health Horizon!
